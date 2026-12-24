@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credit Due</title>
+<meta name="description" content="Finds service credits owed after software outages and writes the claim before the deadline.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ff8f3f'/%3E%3Cpath d='M8 3h16v26l-4-3-4 3-4-3-4 3z' fill='%23fff'/%3E%3Cpath d='M12 10h8M12 15h8' stroke='%23201510' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;600;800&family=Martian+Mono:wdth,wght@75,400;75,700&display=swap">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main>
+  <div class="left">
+    <p class="name">Credit Due</p>
+    <h1 id="headline"></h1>
+    <p id="sub"></p>
+    <h2>Claims you could make</h2>
+    <div id="claims"></div>
+    <div class="pay">
+      <label for="fee" id="feelabel"></label>
+      <p>$<input id="fee" type="number" min="0" step="100" inputmode="decimal"></p>
+    </div>
+    <p class="live"><button type="button" id="refresh">Read the status pages now</button> <span id="read" role="status"></span></p>
+  </div>
+  <div class="roll"><article class="receipt" id="receipt" aria-live="polite"></article></div>
+</main>
+<div class="under">
+  <section>
+    <h2>The claim</h2>
+    <div><pre id="letter"></pre><p class="acts"><button type="button" id="copy">Copy the claim</button> <span id="copied" role="status"></span></p><p class="small" id="where"></p></div>
+  </section>
+  <section>
+    <h2>Add your own proof</h2>
+    <div><p>Vendors decide by their own monitoring, so your records help. Paste failures from your monitoring tool with a start and an end on each line. Times without a zone are read as UTC.</p>
+    <label for="log">Your failures</label><textarea id="log" rows="4" spellcheck="false" placeholder="2026-11-25T15:55Z, 2026-11-25T16:52Z"></textarea><p id="logsay" role="status"></p></div>
+  </section>
+  <section>
+    <h2>What has already run out</h2>
+    <div><p id="pastsay"></p><div class="past"><table id="past"></table></div><p class="small">Each cell is minutes marked as an outage, out of the minutes allowed. Dark cells were over the limit. The status page is evidence, not the vendor's own measurement.</p></div>
+  </section>
+  <section>
+    <h2>Another vendor</h2>
+    <div><p>Any company with a contract target works. Type the terms, then list its outages.</p>
+      <div class="own"><label>Vendor<input id="oname" value="My vendor"></label><label>Uptime promised, %<input id="otarget" type="number" step="0.01" value="99.9"></label><label>Credit, %<input id="ocredit" type="number" value="10"></label><label>Paid this month, $<input id="ofee" type="number" value="2000"></label></div>
+      <label for="oout">Its outages, one per line</label><textarea id="oout" rows="3" spellcheck="false" placeholder="2026-12-03T09:00Z, 2026-12-03T10:20Z"></textarea><p id="osay" role="status"></p></div>
+  </section>
+  <footer>
+    <p>Sources: the public status pages and the published terms linked on each receipt. Terms were read on December 24, 2026. The GitHub terms are the last version its documentation publishes, for customers who signed before 2021. Your contract may differ and always wins.</p>
+    <p>An independent portfolio project by <a href="https://github.com/rbbtz">Rob Betz</a>. Not legal advice, and not connected to any vendor named here.</p>
+  </footer>
+</div>
+<script src="data/incidents.js"></script>
+<script src="src/credit.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
