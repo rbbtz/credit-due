@@ -12,6 +12,7 @@
 </head>
 <body>
 <main>
+<div class="bill">
   <div class="left">
     <p class="name">Credit Due</p>
     <h1 id="headline"></h1>
@@ -25,11 +26,11 @@
     <p class="live"><button type="button" id="refresh">Read the status pages now</button> <span id="read" role="status"></span></p>
   </div>
   <div class="roll"><article class="receipt" id="receipt" aria-live="polite"></article></div>
-</main>
+</div>
 <div class="under">
   <section>
     <h2>The claim</h2>
-    <div><pre id="letter"></pre><p class="acts"><button type="button" id="copy">Copy the claim</button> <span id="copied" role="status"></span></p><p class="small" id="where"></p></div>
+    <div><pre id="letter" tabindex="0" role="region" aria-label="The claim"></pre><p class="acts"><button type="button" id="copy">Copy the claim</button> <span id="copied" role="status"></span></p><p class="small" id="where"></p></div>
   </section>
   <section>
     <h2>Add your own proof</h2>
@@ -38,7 +39,7 @@
   </section>
   <section>
     <h2>What has already run out</h2>
-    <div><p id="pastsay"></p><div class="past"><table id="past"></table></div><p class="small">Each cell is minutes marked as an outage, out of the minutes allowed. Dark cells were over the limit. The status page is evidence, not the vendor's own measurement.</p></div>
+    <div><p id="pastsay"></p><div class="past" tabindex="0" role="region" aria-label="Past outages by month"><table id="past"></table></div><p class="small">Each cell is minutes marked as an outage, out of the minutes allowed. Dark cells were over the limit. The status page is evidence, not the vendor's own measurement.</p></div>
   </section>
   <section>
     <h2>Another vendor</h2>
@@ -51,6 +52,7 @@
     <p>An independent portfolio project by <a href="https://github.com/rbbtz">Rob Betz</a>. Not legal advice, and not connected to any vendor named here.</p>
   </footer>
 </div>
+</main>
 <script src="data/incidents.js"></script>
 <script src="src/credit.js"></script>
 <script src="src/app.js"></script>
