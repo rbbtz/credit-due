@@ -4,7 +4,7 @@
 body { margin: 0; background: #fff; color: var(--ink); font: 400 17px/1.5 "Rethink Sans", system-ui, sans-serif; overflow-x: clip; }
 h1, h2, h3, p, pre { margin: 0; } a { color: inherit; } button, input, textarea, select { font: inherit; color: inherit; } button { cursor: pointer; }
 :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
-main { background: var(--bg); display: grid; grid-template-columns: 1.15fr minmax(330px, 440px); gap: 0 clamp(28px, 6vw, 96px); padding: 16px clamp(16px, 4vw, 64px) 0; align-items: start; }
+.bill { background: var(--bg); display: grid; grid-template-columns: 1.15fr minmax(330px, 440px); gap: 0 clamp(28px, 6vw, 96px); padding: 16px clamp(16px, 4vw, 64px) 0; align-items: start; }
 .name { font-weight: 800; font-size: 19px; }
 h1 { font-size: clamp(37px, 5.6vw, 78px); line-height: .98; font-weight: 800; letter-spacing: -.045em; margin: clamp(22px, 4vw, 60px) 0 18px; text-wrap: balance; max-width: 12ch; }
 #sub { font-size: 19px; max-width: 44ch; margin-bottom: 34px; }
@@ -26,4 +26,4 @@ label { font-weight: 600; } textarea { display: block; width: 100%; border: 2px 
 .past { overflow-x: auto; } .past table { border-collapse: separate; border-spacing: 3px; width: 100%; margin-top: 14px; } .past th { text-align: left; font-weight: 600; padding: 6px 8px 6px 0; } .past td { background: var(--deep); padding: 10px 9px; font-weight: 600; font-variant-numeric: tabular-nums; } .past thead td { background: none; } .past td.over { background: var(--ink); color: #fff; } .past small { font-size: 13px; font-weight: 400; white-space: nowrap; }
 .own { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin-top: 14px; } .own input { display: block; width: 100%; min-height: 46px; border: 0; border-bottom: 2px solid var(--ink); font-weight: 400; background: none; }
 .small { font-size: 14.5px; color: #65574d; margin-top: 10px; } footer { border-top: 1px solid var(--rule); margin-top: 52px; padding: 16px 0 46px; font-size: 14.5px; color: #65574d; } footer p { max-width: 94ch; margin-bottom: 8px; }
-@media (max-width: 900px) { main, .under section { grid-template-columns: 1fr; } .roll { position: static; } h1 { max-width: none; } .live { padding-bottom: 26px; } .receipt { padding-inline: 18px; } }
+@media (max-width: 900px) { .bill, .under section { grid-template-columns: 1fr; } .roll { position: static; } h1 { max-width: none; } .live { padding-bottom: 26px; } .receipt { padding-inline: 18px; } }
