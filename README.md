@@ -4,7 +4,7 @@
 
 **[Open the live demo](https://rbbtz.github.io/credit-due/)**
 
-![An orange page with a long printed receipt listing outages and the credit owed](docs/screenshot.png)
+![A coral page with a long printed receipt listing outages and the credit owed](docs/screenshot.png)
 
 The outages are real and come from public status pages. The prices are yours to enter.
 
@@ -45,6 +45,8 @@ A status page is evidence. It is not the vendor's own measurement, and the vendo
 ## Why it looks this way
 
 It is a till receipt, because that is what a claim is: a list of items, a sum and an amount owed. The marks at the foot of the receipt are the days of the period, with a bar for each outage.
+
+The colors come from one set in _A Dictionary of Color Combinations_, which Sanzo Wada began in the 1930s. Every project of mine uses the same set.
 
 ## Limits
 
